@@ -13,10 +13,10 @@ Local Multiplayer and LAN Multiplayer
 Pass & Play allows multiple people to play on one device. Information entered for that match remains on that device.
 LAN Multiplayer allows players on the same local Wi-Fi network or phone hotspot to join a shared game. To operate the match, relevant game information—such as player display names, avatars, turns, movement choices, board positions, property ownership and game transactions—is exchanged between participating devices over the local network. The host device coordinates the match.
 This information is shared with the other participants in that LAN match so that each device can display and update the same game. It is not an upload to a Capital Control cloud game server operated by us.
-Use a display name that you are comfortable sharing with other people in your local game. Do not enter sensitive personal information as a player name.
+Use a display name that you are comfortable sharing with the other people in your local game. Do not enter sensitive personal information as a player name.
 Advertising
 Capital Control: No Dice may display advertisements using Google AdMob. AdMob and its partners may process information such as device identifiers, IP address, app interactions and diagnostic information to provide, measure and help protect advertising services. The information processed and the type of ads shown may depend on your device settings, location and applicable privacy or consent requirements.
-Learn more: https://policies.google.com/privacy
+Learn more: Google Privacy Policy
 Internet and Network Use
 The app may use internet access for third-party services such as advertising. LAN Multiplayer uses local network communication to connect devices on the same Wi-Fi network or phone hotspot.
 The current version does not provide internet-based online multiplayer. If online multiplayer or other network features are added in a future version, this policy will be updated to explain how those features handle information.
